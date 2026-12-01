@@ -48,7 +48,8 @@
     "prepack": "node scripts/build.js"
   },
   "engines": {
-    "node": ">=20.0.0"
+    "node": ">=20.0.0",
+    "dsh": ">=0.2.0 <0.3.0"
   },
   "packageManager": "pnpm@10.33.0",
   "dependencies": {
